@@ -2,6 +2,15 @@
 <rss version="2.0"><channel>
   <title>Blog da Bombalo</title><link>https://bombalo.com.br/blog/</link><language>pt-BR</language>
   <description>SEO, GEO, performance e criação de sites.</description>
+  <item><title>Cliques, impressões, CTR e posição: como ler o Search Console</title><link>https://bombalo.com.br/blog/relatorio-de-desempenho-search-console/</link><guid>https://bombalo.com.br/blog/relatorio-de-desempenho-search-console/</guid>
+  <pubDate>Sat, 19 Dec 2026 09:00:00 -0300</pubDate>
+  <description>O que significam cliques, impressões, taxa de cliques e posição média no Search Console, as pegadinhas de cada número e que decisões tirar deles.</description></item>
+  <item><title>Página não aparece no Google? Motivos comuns e como resolver</title><link>https://bombalo.com.br/blog/pagina-nao-indexada/</link><guid>https://bombalo.com.br/blog/pagina-nao-indexada/</guid>
+  <pubDate>Sat, 19 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Noindex, rastreada mas não indexada, cópia sem canônica: o que significa cada motivo do relatório de indexação do Search Console e quando agir.</description></item>
+  <item><title>Conteúdo duplicado e a tag canonical</title><link>https://bombalo.com.br/blog/conteudo-duplicado-e-canonical/</link><guid>https://bombalo.com.br/blog/conteudo-duplicado-e-canonical/</guid>
+  <pubDate>Sat, 19 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Site com e sem www, links com parâmetros, textos copiados: como o Google lida com páginas repetidas e como indicar qual é a versão principal.</description></item>
   <item><title>Sitemap e robots.txt sem complicação</title><link>https://bombalo.com.br/blog/sitemap-e-robots-txt/</link><guid>https://bombalo.com.br/blog/sitemap-e-robots-txt/</guid>
   <pubDate>Fri, 18 Dec 2026 09:00:00 -0300</pubDate>
   <description>Pra que serve o sitemap, pra que serve o robots.txt e o erro clássico que bloqueia o site inteiro no Google. Explicado sem jargão, com checklist.</description></item>
