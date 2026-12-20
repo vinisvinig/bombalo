@@ -68,8 +68,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-@font-face{font-family:"Clash";src:url({{clash}}) format("woff2");font-weight:200 700;font-display:swap}
-@font-face{font-family:"Figtree";src:url({{figtree}}) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Clash";src:url({{clash}}) format("woff2");font-weight:200 700;font-display:block}
+@font-face{font-family:"Figtree";src:url({{figtree}}) format("woff2");font-weight:300 900;font-display:block}
 :root{
   color-scheme:light dark;
   --lead-bg:#FFF1EA;--lead-em:#FF5B2E;--bg:#FFFFFF;--bg2:#F6F4EF;--bg3:#ECE8E0;--ink:#141413;--muted:#5F5B52;--line:#E4DFD5;
@@ -415,9 +415,9 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     </div>
   </div>
   <div class="stack" aria-label="Alguns trabalhos">
-    <a href="https://vinisvinig.github.io/pousada-duna/" target="_blank" rel="noopener"><img src="{{duna}}" alt="Site Pousada Duna"></a>
-    <a href="https://vinisvinig.github.io/barbearia-navalha/" target="_blank" rel="noopener"><img src="{{navalha}}" alt="Site Barbearia Navalha"></a>
-    <a href="https://vinisvinig.github.io/landing-imobiliaria-varanda/" target="_blank" rel="noopener"><img src="{{varanda}}" alt="Site Varanda Imóveis"></a>
+    <a href="https://vinisvinig.github.io/pousada-duna/" target="_blank" rel="noopener"><img src="{{duna}}" alt="Site Pousada Duna" width="960" height="600" fetchpriority="high"></a>
+    <a href="https://vinisvinig.github.io/barbearia-navalha/" target="_blank" rel="noopener"><img src="{{navalha}}" alt="Site Barbearia Navalha" width="960" height="600"></a>
+    <a href="https://vinisvinig.github.io/landing-imobiliaria-varanda/" target="_blank" rel="noopener"><img src="{{varanda}}" alt="Site Varanda Imóveis" width="960" height="600" fetchpriority="high"></a>
     <span class="tag">feitos do zero</span>
   </div>
   </div>
@@ -515,75 +515,75 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     </div>
     <div class="work">
       <a class="card big fade" href="https://vinisvinig.github.io/landing-advocacia-amparo/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{amparo}}" alt="Site Amparo Advocacia Trabalhista" loading="lazy"></div>
+        <div class="img"><img src="{{amparo}}" alt="Site Amparo Advocacia Trabalhista" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Amparo</h4><p>Advocacia trabalhista</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/pousada-duna/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{duna}}" alt="Site Pousada Duna" loading="lazy"></div>
+        <div class="img"><img src="{{duna}}" alt="Site Pousada Duna" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Duna</h4><p>Pousada</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/advocacia-familia-lemos-ferraz/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{lemos}}" alt="Site Lemos e Ferraz Advocacia" loading="lazy"></div>
+        <div class="img"><img src="{{lemos}}" alt="Site Lemos e Ferraz Advocacia" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Lemos &amp; Ferraz</h4><p>Advocacia de família</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/barbearia-navalha/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{navalha}}" alt="Site Barbearia Navalha" loading="lazy"></div>
+        <div class="img"><img src="{{navalha}}" alt="Site Barbearia Navalha" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Navalha</h4><p>Barbearia</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/landing-imobiliaria-varanda/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{varanda}}" alt="Site Varanda Imóveis" loading="lazy"></div>
+        <div class="img"><img src="{{varanda}}" alt="Site Varanda Imóveis" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Varanda</h4><p>Imobiliária</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/cookies-fornada/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{fornada}}" alt="Site Fornada Cookies" loading="lazy"></div>
+        <div class="img"><img src="{{fornada}}" alt="Site Fornada Cookies" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Fornada</h4><p>Cookies · quentinho a cada duas horas</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/clinica-zenite/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{zenite}}" alt="Site Clínica Zênite" loading="lazy"></div>
+        <div class="img"><img src="{{zenite}}" alt="Site Clínica Zênite" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Zênite</h4><p>Clínica médica</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/sol-e-lua-imbe/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{solelua}}" alt="Site Pousada Sol e Lua Imbé" loading="lazy"></div>
+        <div class="img"><img src="{{solelua}}" alt="Site Pousada Sol e Lua Imbé" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Sol &amp; Lua</h4><p>Pousada em Imbé, RS</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/lume-estudio/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{lume}}" alt="Site Lume Estúdio" loading="lazy"></div>
+        <div class="img"><img src="{{lume}}" alt="Site Lume Estúdio" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Lume Estúdio</h4><p>Estúdio criativo</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/picoles-palito/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{palito}}" alt="Site Palito" loading="lazy"></div>
+        <div class="img"><img src="{{palito}}" alt="Site Palito" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Palito</h4><p>Picolés</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/brasa-hamburgueria/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{brasa}}" alt="Site Brasa Hamburgueria" loading="lazy"></div>
+        <div class="img"><img src="{{brasa}}" alt="Site Brasa Hamburgueria" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Brasa</h4><p>Hamburgueria</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/polpa-discos/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{polpa}}" alt="Site Polpa" loading="lazy"></div>
+        <div class="img"><img src="{{polpa}}" alt="Site Polpa" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Polpa</h4><p>Polpa de frutas</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/perfume-nature/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{nature}}" alt="Site Nature perfume" loading="lazy"></div>
+        <div class="img"><img src="{{nature}}" alt="Site Nature perfume" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Nature</h4><p>Perfume</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/clareira-perfumaria/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{clareira}}" alt="Site Clareira Perfumaria" loading="lazy"></div>
+        <div class="img"><img src="{{clareira}}" alt="Site Clareira Perfumaria" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Clareira</h4><p>Perfumaria</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/otica-iris/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{iris}}" alt="Site Ótica Íris" loading="lazy"></div>
+        <div class="img"><img src="{{iris}}" alt="Site Ótica Íris" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Íris</h4><p>Ótica</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/redesign-conceitual-havaianas/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{havaianas}}" alt="Redesign conceitual Havaianas" loading="lazy"></div>
+        <div class="img"><img src="{{havaianas}}" alt="Redesign conceitual Havaianas" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Havaianas</h4><p>Redesign conceitual</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/redesign-vans/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{vans}}" alt="Redesign conceitual Vans" loading="lazy"></div>
+        <div class="img"><img src="{{vans}}" alt="Redesign conceitual Vans" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Vans</h4><p>Redesign conceitual</p></div><span class="go">{{arrow}}</span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/clinica-folego/" target="_blank" rel="noopener">
-        <div class="img"><img src="{{folego}}" alt="Site Clínica Fôlego" loading="lazy"></div>
+        <div class="img"><img src="{{folego}}" alt="Site Clínica Fôlego" loading="lazy" decoding="async"></div>
         <div class="meta"><div><h4>Fôlego</h4><p>Clínica médica</p></div><span class="go">{{arrow}}</span></div>
       </a>
     </div>
@@ -734,7 +734,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
         <h2 class="display">Já decidiu? Bora começar.</h2>
         <p class="lead">Monta teu briefing em 3 toques e manda. A conversa já começa no WhatsApp com tudo explicado.</p>
         <div class="me">
-          <img src="{{vinicius}}" alt="Vinícius Girardi, fundador da Bombalo" width="72" height="72" loading="lazy">
+          <img src="{{vinicius}}" alt="Vinícius Girardi, fundador da Bombalo" width="72" height="72" loading="lazy" decoding="async">
           <p><b>Oi, eu sou o Vinícius, fundador da Bombalo.</b> Falo direto contigo, do início ao fim.</p>
         </div>
         <div class="contacts">
