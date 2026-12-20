@@ -45,7 +45,7 @@ Antes de buscar qualquer link, pergunta: **"Esse link existiria se o Google não
 
 Associação comercial e industrial da tua cidade, sindicatos patronais, câmaras de dirigentes lojistas, associações de bairro. Muitas têm lista de associados com link para o site. Se tu já é associado, confere se teu negócio aparece e se o link está certo.
 
-Para profissionais liberais, o caminho natural são as entidades da área: comissões, núcleos de estudo, associações de especialidade. Participar de verdade, com palestra ou artigo, costuma render citação.
+Para profissionais intelectuais, o caminho natural são as entidades da área: comissões, núcleos de estudo, associações de especialidade. Participar de verdade, com palestra ou artigo, costuma render citação.
 
 ### 2. Imprensa local
 

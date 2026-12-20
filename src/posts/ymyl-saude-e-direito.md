@@ -13,7 +13,7 @@ Se tu é advogado, médico, psicólogo, nutricionista ou dentista, o teu site jo
 
 YMYL é a sigla em inglês para "Your Money or Your Life", que o Google traduz como "Seu dinheiro ou sua vida". É o rótulo para temas que podem afetar a saúde, a estabilidade financeira ou a segurança de alguém.
 
-Na prática, isso inclui quase tudo o que um profissional liberal publica:
+Na prática, isso inclui quase tudo o que um profissional intelectual publica:
 
 - Sintomas, tratamentos, remédios, dieta, saúde mental.
 - Direitos trabalhistas, divórcio, guarda de filhos, aposentadoria, dívidas.
