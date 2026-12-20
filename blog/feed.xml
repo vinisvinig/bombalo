@@ -2,6 +2,15 @@
 <rss version="2.0"><channel>
   <title>Blog da Bombalo</title><link>https://bombalo.com.br/blog/</link><language>pt-BR</language>
   <description>SEO, GEO, performance e criação de sites.</description>
+  <item><title>YMYL: por que sites de saúde e direito são cobrados mais</title><link>https://bombalo.com.br/blog/ymyl-saude-e-direito/</link><guid>https://bombalo.com.br/blog/ymyl-saude-e-direito/</guid>
+  <pubDate>Sun, 20 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Saúde e direito estão na categoria que o Google chama de YMYL e passam por um crivo maior. Entende o que isso muda no conteúdo do teu site.</description></item>
+  <item><title>E-E-A-T para profissionais liberais</title><link>https://bombalo.com.br/blog/eeat-profissionais-liberais/</link><guid>https://bombalo.com.br/blog/eeat-profissionais-liberais/</guid>
+  <pubDate>Sun, 20 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Experiência, especialização, autoridade e confiança na prática: como o site de advogado, médico, psicólogo ou nutricionista mostra quem está por trás.</description></item>
+  <item><title>Conteúdo feito com IA: o Google pune ou não?</title><link>https://bombalo.com.br/blog/conteudo-com-ia-e-o-google/</link><guid>https://bombalo.com.br/blog/conteudo-com-ia-e-o-google/</guid>
+  <pubDate>Sun, 20 Dec 2026 09:00:00 -0300</pubDate>
+  <description>O Google não pune texto só por ter sido feito com IA. Pune conteúdo inútil em escala. Vê onde a IA ajuda e onde ela vira problema.</description></item>
   <item><title>Cliques, impressões, CTR e posição: como ler o Search Console</title><link>https://bombalo.com.br/blog/relatorio-de-desempenho-search-console/</link><guid>https://bombalo.com.br/blog/relatorio-de-desempenho-search-console/</guid>
   <pubDate>Sat, 19 Dec 2026 09:00:00 -0300</pubDate>
   <description>O que significam cliques, impressões, taxa de cliques e posição média no Search Console, as pegadinhas de cada número e que decisões tirar deles.</description></item>
