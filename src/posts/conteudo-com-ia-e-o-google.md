@@ -53,7 +53,7 @@ Pouca gente lembra, mas a revisão vale também para [título, meta description]
 
 Para conteúdo em geral, o Google recomenda, mas não exige. A sugestão é considerar informar como o conteúdo foi criado quando isso fizer sentido para o teu público. Na documentação sobre conteúdo útil, ele propõe pensar em "quem, como e por quê": quem fez, como fez (incluindo uso de automação) e por que fez.
 
-Um ponto que não é opcional: o Google diz que inventar perfis falsos de autores é engano e torna a página não confiável. Se o texto é assinado por alguém, essa pessoa precisa existir e ter revisado o conteúdo. O post [E-E-A-T para profissionais liberais](/blog/eeat-profissionais-liberais/) fala mais de autoria.
+Um ponto que não é opcional: o Google diz que inventar perfis falsos de autores é engano e torna a página não confiável. Se o texto é assinado por alguém, essa pessoa precisa existir e ter revisado o conteúdo. O post [E-E-A-T para profissionais intelectuais](/blog/eeat-profissionais-liberais/) fala mais de autoria.
 
 Se tu é profissional de saúde ou advogado, confere também se o teu conselho tem alguma orientação sobre uso de IA em conteúdo e publicidade. As regras de cada profissão mudam, e na dúvida o caminho é perguntar direto ao conselho.
 

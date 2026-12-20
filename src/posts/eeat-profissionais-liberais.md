@@ -1,15 +1,15 @@
 ---
-title: "E-E-A-T para profissionais liberais"
+title: "E-E-A-T para profissionais intelectuais"
 description: Experiência, especialização, autoridade e confiança na prática: como o site de advogado, médico, psicólogo ou nutricionista mostra quem está por trás.
 date: 2026-12-20
 category: SEO, Conteúdo
 image: eeat-profissionais-liberais.jpg
-image_alt: E-E-A-T para profissionais liberais
+image_alt: E-E-A-T para profissionais intelectuais
 ---
 
 Tem site de clínica que fala de tratamentos, mostra fotos bonitas e não diz em nenhum lugar quem atende. Tem site de escritório com textos jurídicos bem escritos e nenhuma assinatura. Para quem está decidindo a quem confiar a própria saúde ou um processo, isso é um buraco enorme. E o Google também presta atenção nisso.
 
-O nome que ele dá é E-E-A-T. Parece sigla de laboratório, mas, para profissional liberal, é basicamente o óbvio bem feito.
+O nome que ele dá é E-E-A-T. Parece sigla de laboratório, mas, para profissional intelectual, é basicamente o óbvio bem feito.
 
 ## O que é E-E-A-T
 
@@ -96,7 +96,7 @@ Promessa de resultado, aliás, é vedada ou restrita por vários conselhos. E é
 
 ## Resumindo
 
-E-E-A-T não é um número nem um plugin: é mostrar, com clareza, quem está por trás do conteúdo, com que formação e por que dá para confiar. Para profissional liberal, isso coincide com o que o conselho já exige: identificação, registro, títulos verdadeiros e nenhuma promessa. Quem faz isso bem ajuda o paciente, o cliente e o Google ao mesmo tempo.
+E-E-A-T não é um número nem um plugin: é mostrar, com clareza, quem está por trás do conteúdo, com que formação e por que dá para confiar. Para profissional intelectual, isso coincide com o que o conselho já exige: identificação, registro, títulos verdadeiros e nenhuma promessa. Quem faz isso bem ajuda o paciente, o cliente e o Google ao mesmo tempo.
 
 Quer saber se teu site transmite a confiança que teu trabalho merece? A Bombalo faz uma [análise grátis](/#analise) e te responde em até 24 horas.
 

@@ -23,7 +23,7 @@ Imagina uma pessoa em Gravataí pesquisando "posso ser demitido durante o auxíl
 
 ## O que o Google diz oficialmente
 
-Na documentação sobre conteúdo útil, o Google explica que dá mais peso ao E-E-A-T quando o tema é YMYL. E-E-A-T quer dizer experiência, especialização, autoridade e confiabilidade, e o próprio Google diz que a confiança é o item mais importante dos quatro. O post [E-E-A-T para profissionais liberais](/blog/eeat-profissionais-liberais/) mostra cada letra na prática.
+Na documentação sobre conteúdo útil, o Google explica que dá mais peso ao E-E-A-T quando o tema é YMYL. E-E-A-T quer dizer experiência, especialização, autoridade e confiabilidade, e o próprio Google diz que a confiança é o item mais importante dos quatro. O post [E-E-A-T para profissionais intelectuais](/blog/eeat-profissionais-liberais/) mostra cada letra na prática.
 
 Dois detalhes que costumam ser mal explicados por aí:
 
