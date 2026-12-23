@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bombalo.com.br/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bombalo.com.br/privacidade/</loc>
@@ -10,7 +10,19 @@
   </url>
   <url>
     <loc>https://bombalo.com.br/blog/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bombalo.com.br/blog/uma-pagina-por-servico/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bombalo.com.br/blog/seo-para-nutricionistas/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bombalo.com.br/blog/seo-para-dentistas/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://bombalo.com.br/blog/seo-para-psicologos/</loc>
