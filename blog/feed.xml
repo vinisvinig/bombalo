@@ -2,6 +2,24 @@
 <rss version="2.0"><channel>
   <title>Blog da Bombalo</title><link>https://bombalo.com.br/blog/</link><language>pt-BR</language>
   <description>SEO, GEO, performance e criação de sites.</description>
+  <item><title>Trechos em destaque: como ganhar a &quot;posição zero&quot;</title><link>https://bombalo.com.br/blog/trechos-em-destaque/</link><guid>https://bombalo.com.br/blog/trechos-em-destaque/</guid>
+  <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+  <description>O trecho em destaque mostra tua resposta antes dos resultados comuns. Não há código que garanta, mas há um jeito de escrever que aumenta as chances.</description></item>
+  <item><title>Indexação mobile-first: o Google olha teu site pelo celular</title><link>https://bombalo.com.br/blog/indexacao-mobile-first/</link><guid>https://bombalo.com.br/blog/indexacao-mobile-first/</guid>
+  <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+  <description>O Google indexa e classifica teu site pela versão de celular. Se algo some ou fica faltando no celular, para o Google também não existe. Vê o que conferir.</description></item>
+  <item><title>Imagens que ajudam no Google: alt, nome do arquivo e contexto</title><link>https://bombalo.com.br/blog/imagens-e-seo/</link><guid>https://bombalo.com.br/blog/imagens-e-seo/</guid>
+  <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+  <description>IMG_4021.jpg sem texto alternativo não diz nada ao Google. Vê como nome do arquivo, alt, legenda e contexto fazem tuas imagens trabalharem a teu favor.</description></item>
+  <item><title>HTTPS: por que o cadeado no navegador importa</title><link>https://bombalo.com.br/blog/https-e-seguranca/</link><guid>https://bombalo.com.br/blog/https-e-seguranca/</guid>
+  <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Site sem HTTPS aparece como &quot;Não seguro&quot; no navegador e afasta cliente antes do primeiro contato. Entende o que é o certificado e por que o Google se importa.</description></item>
+  <item><title>Nome, endereço e telefone iguais em todo lugar</title><link>https://bombalo.com.br/blog/consistencia-nap/</link><guid>https://bombalo.com.br/blog/consistencia-nap/</guid>
+  <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Telefone antigo no Instagram, endereço diferente no site e outro nome no Google: dados desencontrados confundem cliente e buscador. Vê como arrumar.</description></item>
+  <item><title>Acessibilidade e SEO andam juntos</title><link>https://bombalo.com.br/blog/acessibilidade-e-seo/</link><guid>https://bombalo.com.br/blog/acessibilidade-e-seo/</guid>
+  <pubDate>Sat, 26 Dec 2026 09:00:00 -0300</pubDate>
+  <description>Site acessível atende mais gente, cumpre a lei e ainda facilita a vida do Google. Vê os pontos em que acessibilidade e SEO se encontram, com base na WCAG.</description></item>
   <item><title>Páginas por cidade: quando ajudam e quando viram spam</title><link>https://bombalo.com.br/blog/paginas-por-cidade/</link><guid>https://bombalo.com.br/blog/paginas-por-cidade/</guid>
   <pubDate>Thu, 24 Dec 2026 09:00:00 -0300</pubDate>
   <description>Atende Porto Alegre, Canoas e Gravataí? Página por cidade pode ajudar ou virar página de entrada, que o Google trata como spam. Vê onde fica a linha.</description></item>
