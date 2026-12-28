@@ -2,7 +2,7 @@
 title: "Conteúdo feito com IA: o Google pune ou não?"
 description: O Google não pune texto só por ter sido feito com IA. Pune conteúdo inútil em escala. Vê onde a IA ajuda e onde ela vira problema.
 date: 2026-12-20
-category: SEO, Conteúdo
+category: SEO, Conteúdo, IA
 image: conteudo-com-ia-e-o-google.jpg
 image_alt: Conteúdo feito com IA e o Google
 ---
