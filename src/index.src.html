@@ -126,6 +126,7 @@ nav .btn{padding:11px 20px;font-size:14.5px;min-height:0}
 .sub{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:560px;margin-top:24px}
 .sub b{color:var(--ink);font-weight:700}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.pains{position:relative;overflow-x:clip;padding:clamp(90px,14vh,150px) 0 clamp(20px,4vh,40px)}
 .knot{position:relative;height:clamp(80px,11vh,120px);margin:clamp(16px,3vh,34px) 0 clamp(12px,2vh,24px)}
 .knot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .knot path{fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
@@ -421,6 +422,10 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <span class="tag">feitos do zero</span>
   </div>
   </div>
+</header>
+
+<main>
+<section class="pains" id="numeros" aria-label="Números da Bombalo">
   <div class="knot" id="knot" aria-hidden="true">
     <svg id="knotSvg"><path id="knotPath"/><circle class="tip" id="knotTip" r="9"/></svg>
     <span class="chip" data-t=".16"><s>site que não abre</s></span>
@@ -434,9 +439,8 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <div><strong><em>+</em>2,5 mi</strong><span>de usuários impactados em produto</span></div>
     <div><strong>24h</strong><span>pra receber a proposta</span></div>
   </div>
-</header>
+</section>
 
-<main>
 <section class="block" id="servicos">
   <div class="wrap">
     <div class="head fade">
@@ -828,11 +832,15 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
   addEventListener('resize', size);
   if (document.fonts) document.fonts.ready.then(size);
 
-  // o fio se desembaraça sozinho logo que a página abre
+  // o fio se desembaraça quando a seção aparece na tela
   if (!reduce){
-    const t0 = performance.now() + 700, dur = 2600;
-    const step = now => { prog = Math.max(0, Math.min(1, (now - t0) / dur)); draw(prog); if (prog < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
+    const play = () => {
+      const t0 = performance.now() + 300, dur = 2600;
+      const step = now => { prog = Math.max(0, Math.min(1, (now - t0) / dur)); draw(prog); if (prog < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+    const ko = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)){ ko.disconnect(); play(); } }, {threshold:.6});
+    ko.observe(knot);
   }
 
   const promises = [...document.querySelectorAll('#promises p')];
