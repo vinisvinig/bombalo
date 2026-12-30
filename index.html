@@ -75,14 +75,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --lead-bg:#FFF1EA;--lead-em:#FF5B2E;--bg:#FFFFFF;--bg2:#F6F4EF;--bg3:#ECE8E0;--ink:#141413;--muted:#5F5B52;--line:#E4DFD5;
   --orange:#FF5B2E;--orange2:#FF7A52;--dark:#141413;
   --btn:#FF5B2E;--btn-ink:#FFFFFF;--btn-h:#F04A1C;--acc:#FF5B2E;--pill:#FF5B2E;--pill-ink:#FFFFFF;
-  --ghost:#C9C4B8;--soft:#3D3A33;--dim:#D8D3C8;--navbg:rgba(255,255,255,.88);--shadow:rgba(20,20,19,.18);--frame:#E4DFD5;
+  --ghost:#C9C4B8;--num:#F7572E;--off:#A09379;--soft:#3D3A33;--dim:#D8D3C8;--navbg:rgba(255,255,255,.88);--shadow:rgba(20,20,19,.18);--frame:#E4DFD5;
   --lilac:#CFC2FF;--peach:#FFD5B5;--sky:#C2E4F3;
   --r:22px;
 }
 @media (prefers-color-scheme:dark){:root{
   --lead-bg:#2A1913;--lead-em:#FF5B2E;--bg:#141413;--bg2:#1D1D1B;--bg3:#262624;--ink:#F4F1EA;--muted:#A7A398;--line:#34332F;
   --btn:#F4F1EA;--btn-ink:#141413;--btn-h:#FFFFFF;--acc:#FF5B2E;--pill:#FF5B2E;--pill-ink:#FFFFFF;
-  --ghost:#5a5850;--soft:#D5D1C6;--dim:#4a4943;--navbg:rgba(20,20,19,.86);--shadow:rgba(0,0,0,.5);--frame:#3a3934;
+  --ghost:#5a5850;--num:#FF5B2E;--off:#4a4943;--soft:#D5D1C6;--dim:#4a4943;--navbg:rgba(20,20,19,.86);--shadow:rgba(0,0,0,.5);--frame:#3a3934;
 }}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:80px;scroll-behavior:smooth}
@@ -135,7 +135,7 @@ nav .btn{padding:11px 20px;font-size:14.5px;min-height:0}
 .chip s{text-decoration-thickness:2px;text-decoration-color:var(--orange)}
 .proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:clamp(30px,5vw,60px)}
 .proof div{display:flex;flex-direction:column;padding:clamp(22px,3vw,34px);border-radius:var(--r);background:var(--bg2);box-shadow:inset 0 0 0 1px var(--line)}
-.proof strong{font-family:"Clash";font-weight:600;font-size:clamp(52px,6.4vw,96px);line-height:.95;letter-spacing:-.03em;color:var(--acc)}
+.proof strong{font-family:"Clash";font-weight:600;font-size:clamp(52px,6.4vw,96px);line-height:.95;letter-spacing:-.03em;color:var(--num)}
 .proof strong em{font-style:normal}
 .proof span{font-size:clamp(15px,1.3vw,18px);font-weight:600;color:var(--ink);margin-top:10px}
 @media (max-width:700px){.proof{grid-template-columns:minmax(0,1fr)}}
@@ -149,7 +149,7 @@ section.block{padding:clamp(80px,11vw,140px) 0}
 /* PROMESSAS */
 #promessas{padding:clamp(60px,8vw,100px) 0;border-block:1px solid var(--line)}
 .promises{display:grid;gap:clamp(6px,1vw,12px)}
-.promises p{font-family:"Clash";font-weight:600;font-size:clamp(34px,5.6vw,84px);line-height:1.02;letter-spacing:-.02em;color:var(--dim);transition:color .5s}
+.promises p{font-family:"Clash";font-weight:600;font-size:clamp(34px,5.6vw,84px);line-height:1.02;letter-spacing:-.02em;color:var(--off);transition:color .5s}
 .promises p.on{color:var(--ink)}
 .promises p.on::after{content:"";display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--orange);margin-left:.18em;vertical-align:.08em}
 
@@ -194,14 +194,14 @@ section.block{padding:clamp(80px,11vw,140px) 0}
 .card img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
 .card:hover img{transform:scale(1.04)}
 .card .meta{padding:14px 16px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.card h4{font-family:"Clash";font-weight:600;font-size:20px;line-height:1.1}
+.card h3{font-family:"Clash";font-weight:600;font-size:20px;line-height:1.1}
 .card p{font-size:13.5px;color:var(--muted)}
 .card .go{flex:none;width:34px;height:34px;border-radius:50%;background:var(--bg3);display:grid;place-items:center;transition:background .2s,transform .3s,color .2s}
 .card:hover .go{background:var(--btn);color:var(--btn-ink);transform:rotate(-45deg)}
 .card .go svg{width:16px;height:16px}
 .card.big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
 .card.big .img{flex:1;aspect-ratio:auto;min-height:0}
-.card.big h4{font-size:26px}
+.card.big h3{font-size:26px}
 .work .more{display:none}
 .work.all .more{display:block}
 .all-btn{display:flex;margin:24px auto 0}
@@ -476,7 +476,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
           <div><b>Depois</b>Abre na hora, explica em cinco segundos e leva direto pro teu WhatsApp.</div>
         </div>
         <ul><li>Site sob medida</li><li>SEO técnico</li><li>Textos</li><li>Domínio e hospedagem 1 ano</li><li>Suporte 24/7</li></ul>
-        <div class="price"><div><small>a partir de</small><strong>R$ 2.500</strong></div><a href="https://wa.me/5551997078984?text=Oi%2C%20Bombalo!%20Quero%20saber%20sobre%20o%20Site%20que%20vende." target="_blank" rel="noopener">Quero esse</a></div>
+        <div class="price"><div><small>a partir de</small><strong>R$ 2.500</strong></div><a href="https://wa.me/5551997078984?text=Oi%2C%20Bombalo!%20Quero%20saber%20sobre%20o%20Site%20que%20vende." target="_blank" rel="noopener" aria-label="Quero esse: Site que vende">Quero esse</a></div>
       </article>
       <article class="svc fade">
         <span class="n">02</span>
@@ -486,7 +486,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
           <div><b>Depois</b>Fluxo claro, interface consistente e número de conversão subindo.</div>
         </div>
         <ul><li>Auditoria UX/UI</li><li>Redesign</li><li>Design System</li><li>Suporte pós-lançamento</li></ul>
-        <div class="price"><div><small>a partir de</small><strong>R$ 4.000</strong></div><a href="https://wa.me/5551997078984?text=Oi%2C%20Bombalo!%20Quero%20saber%20sobre%20o%20Redesign%20de%20produto." target="_blank" rel="noopener">Quero esse</a></div>
+        <div class="price"><div><small>a partir de</small><strong>R$ 4.000</strong></div><a href="https://wa.me/5551997078984?text=Oi%2C%20Bombalo!%20Quero%20saber%20sobre%20o%20Redesign%20de%20produto." target="_blank" rel="noopener" aria-label="Quero esse: Redesign de produto">Quero esse</a></div>
       </article>
       <article class="svc fade">
         <span class="n">03</span>
@@ -496,7 +496,7 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
           <div><b>Depois</b>Pesquisa com usuário, protótipo testado e prioridade clara.</div>
         </div>
         <ul><li>Pesquisa</li><li>Protótipo</li><li>Teste de usabilidade</li><li>Roadmap</li></ul>
-        <div class="price"><div><small>a partir de</small><strong>R$ 3.000</strong></div><a href="https://wa.me/5551997078984?text=Oi%2C%20Bombalo!%20Quero%20saber%20sobre%20a%20Consultoria%20UX." target="_blank" rel="noopener">Quero esse</a></div>
+        <div class="price"><div><small>a partir de</small><strong>R$ 3.000</strong></div><a href="https://wa.me/5551997078984?text=Oi%2C%20Bombalo!%20Quero%20saber%20sobre%20a%20Consultoria%20UX." target="_blank" rel="noopener" aria-label="Quero esse: Consultoria UX">Quero esse</a></div>
       </article>
     </div>
     <div class="ways-head fade">
@@ -537,79 +537,79 @@ height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Ma
     <div class="work">
       <a class="card big fade" href="https://vinisvinig.github.io/landing-advocacia-amparo/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/amparo.webp" alt="Site Amparo Advocacia Trabalhista" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Amparo</h4><p>Advocacia trabalhista</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Amparo</h3><p>Advocacia trabalhista</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/pousada-duna/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/duna.webp" alt="Site Pousada Duna" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Duna</h4><p>Pousada</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Duna</h3><p>Pousada</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/advocacia-familia-lemos-ferraz/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/lemos.webp" alt="Site Lemos e Ferraz Advocacia" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Lemos &amp; Ferraz</h4><p>Advocacia de família</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Lemos &amp; Ferraz</h3><p>Advocacia de família</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/barbearia-navalha/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/navalha.webp" alt="Site Barbearia Navalha" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Navalha</h4><p>Barbearia</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Navalha</h3><p>Barbearia</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/landing-imobiliaria-varanda/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/varanda.webp" alt="Site Varanda Imóveis" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Varanda</h4><p>Imobiliária</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Varanda</h3><p>Imobiliária</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/acima-trilhas/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/acima.webp" alt="Site Acima, trilhas e acampamentos" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Acima</h4><p>Trilhas e acampamentos</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Acima</h3><p>Trilhas e acampamentos</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/cookies-fornada/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/fornada.webp" alt="Site Fornada Cookies" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Fornada</h4><p>Cookies · quentinho a cada duas horas</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Fornada</h3><p>Cookies · quentinho a cada duas horas</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/clinica-zenite/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/zenite.webp" alt="Site Clínica Zênite" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Zênite</h4><p>Clínica médica</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Zênite</h3><p>Clínica médica</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card fade" href="https://vinisvinig.github.io/sol-e-lua-imbe/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/solelua.webp" alt="Site Pousada Sol e Lua Imbé" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Sol &amp; Lua</h4><p>Pousada em Imbé, RS</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Sol &amp; Lua</h3><p>Pousada em Imbé, RS</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/lume-estudio/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/lume.webp" alt="Site Lume Estúdio" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Lume Estúdio</h4><p>Estúdio criativo</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Lume Estúdio</h3><p>Estúdio criativo</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/picoles-palito/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/palito.webp" alt="Site Palito" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Palito</h4><p>Picolés</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Palito</h3><p>Picolés</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/brasa-hamburgueria/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/brasa.webp" alt="Site Brasa Hamburgueria" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Brasa</h4><p>Hamburgueria</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Brasa</h3><p>Hamburgueria</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/polpa-discos/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/polpa.webp" alt="Site Polpa" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Polpa</h4><p>Polpa de frutas</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Polpa</h3><p>Polpa de frutas</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/perfume-nature/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/nature.webp" alt="Site Nature perfume" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Nature</h4><p>Perfume</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Nature</h3><p>Perfume</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/clareira-perfumaria/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/clareira.webp" alt="Site Clareira Perfumaria" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Clareira</h4><p>Perfumaria</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Clareira</h3><p>Perfumaria</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/otica-iris/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/iris.webp" alt="Site Ótica Íris" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Íris</h4><p>Ótica</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Íris</h3><p>Ótica</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/redesign-conceitual-havaianas/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/havaianas.webp" alt="Redesign conceitual Havaianas" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Havaianas</h4><p>Redesign conceitual</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Havaianas</h3><p>Redesign conceitual</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/redesign-vans/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/vans.webp" alt="Redesign conceitual Vans" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Vans</h4><p>Redesign conceitual</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Vans</h3><p>Redesign conceitual</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
       <a class="card more fade" href="https://vinisvinig.github.io/clinica-folego/" target="_blank" rel="noopener">
         <div class="img"><img src="/img/folego.webp" alt="Site Clínica Fôlego" loading="lazy" decoding="async"></div>
-        <div class="meta"><div><h4>Fôlego</h4><p>Clínica médica</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="meta"><div><h3>Fôlego</h3><p>Clínica médica</p></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </a>
     </div>
     <button class="btn ghost all-btn" id="allBtn" type="button" aria-expanded="false">Ver todos os cases (19)</button>
